@@ -36,6 +36,7 @@ public class TwoPointer {
         int left= p.removeDuplicates(nums);
         System.out.println(left);
 
-
     }
 }
+//TimeComplexity=O(n)
+//Auxillary Space Complexity=O(1)
